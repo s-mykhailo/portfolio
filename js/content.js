@@ -6,7 +6,7 @@
    ============================================================================= */
 
 window.CONTACTS = {
-  telegram:   { url: 'https://t.me/savchenko_myhailo', label: '@savchenko_myhailo' },
+  telegram:   { url: 'https://t.me/savchenko_mykhailo', label: '@savchenko_mykhailo' },
   instagram:  { url: '', label: '' },   // e.g. 'https://instagram.com/yourname', '@yourname'
   builtbybit: { url: 'https://builtbybit.com/members/smykhailo.949841/', label: 'smykhailo' },
   discord:    { url: 'https://discordapp.com/users/968425423644012565', label: 'by_sw1low' },   // invite or profile link, label e.g. 'yourname'

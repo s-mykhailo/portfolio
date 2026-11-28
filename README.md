@@ -100,3 +100,13 @@ npx wrangler pages deploy . --project-name s-mykhailo-portfolio
 - Для гарного прев'ю посилання в месенджерах додай `og:image` (PNG 1200×630)
   у `<head>` `index.html`.
 - Шрифти Unbounded і Onest під ліцензією SIL OFL (текст у `fonts/OFL.txt`).
+
+---
+
+## Автооновлення та автор
+
+Сервіси автооновлюються з GitHub.
+
+- Репозиторій: https://github.com/s-mykhailo/portfolio
+- Канал: https://t.me/s_mykhailo_dev
+- Автор: https://t.me/savchenko_mykhailo
